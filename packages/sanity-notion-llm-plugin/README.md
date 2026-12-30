@@ -42,7 +42,7 @@ SANITY_STUDIO_BACKEND_URL=https://sanity-notion-llm-api.vercel.app
 
 ## Requirements
 
-- Sanity v3+ or v4+
+- Sanity Studio v3, v4, v6 or v7
 - React v18+ or v19+
 - Node >=18.0.0
 - Backend API server
