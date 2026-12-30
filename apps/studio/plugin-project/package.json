@@ -16,12 +16,12 @@
   ],
   "dependencies": {
     "@sanity-notion-llm/shared": "npm:sanity-hermes-shared@*",
-    "@sanity/vision": "^4.20.3",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "sanity": "^4.20.3",
+    "@sanity/vision": "^7.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.1.0",
     "sanity-hermes": "*",
-    "styled-components": "^6.1.18"
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
     "@sanity/eslint-config-studio": "^5.0.2",
